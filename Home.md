@@ -1,5 +1,11 @@
 # Sherlock Wiki
 
+Using the `sherlock-import` command it's possible to import and update various catalogues including Milliquas, Veron AGN and the NED-D catalogues. [See here for details](Catalogue Importers). 
+
+```bash
+sherlock-importers <cat_name> <pathToDataFile> <cat_version> [-s <pathToSettingsFile>]
+```
+
 [State of Code Before Refactoring](State of Code Before Refactoring)  
 [The Refactored the Code](Refactoring the Code)  
 

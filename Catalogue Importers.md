@@ -7,11 +7,13 @@ Usage:
 
 For example:
 
+```bash
 	> sherlock-importers milliquas ~/Desktop/milliquas.txt 4.5
 	1153111 / 1153111 milliquas data added to memory
 	1153111 / 1153111 rows inserted into tcs_cat_milliquas_v4_5
 	5694 / 5694 htmIds added to tcs_cat_milliquas_v4_5
-	
+```
+
 The command currently supports imports for the following catalogues:
 
 * Milliquas

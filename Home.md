@@ -11,6 +11,11 @@ sherlock-importers stream <stream_name> [-s <pathToSettingsFile>]
 
 There are a few cron-scripts that handle the [automation of imports and database updates](Automation).
 
+## Database Scheme
+
+There's a strict table naming syntax for the crossmatch-catalogues database to help deal with catalogue versioning (as updated versions of out crossmatch catalogues are released) and to help ease the burden of modifying crossmatch algorithms employed.
+
+
 ## Extra Notes
 
 [Notes on Connecting to the Databases](Notes on Connecting to the Databases)

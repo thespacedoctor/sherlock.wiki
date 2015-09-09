@@ -1,4 +1,4 @@
-Last Updated 20150909 161312  
+Last Updated 2015-09-09 16:13  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

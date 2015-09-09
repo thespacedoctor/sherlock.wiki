@@ -7,9 +7,10 @@ sherlock-importers cat <cat_name> <pathToDataFile> <cat_version> [-s <pathToSett
 sherlock-importers stream <stream_name> [-s <pathToSettingsFile>]
 ```
 
-[State of Code Before Refactoring](State of Code Before Refactoring)  
-[The Refactored the Code](Refactoring the Code)  
+
 
 ## Extra Notes
 
 [Notes on Connecting to the Databases](Notes on Connecting to the Databases)
+[State of Code Before Refactoring](State of Code Before Refactoring)  
+[The Refactored the Code](Refactoring the Code)  

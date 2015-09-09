@@ -1,6 +1,6 @@
 ## Table Classes
 
-There are 3 types of tables in the `crossmatch_catalogues` database:
+There are 3 classes of tables in the `crossmatch_catalogues` database:
 
 | Table Type  | Prefix | Notes | Example |
 | :------------ | :----------- | :----------- | :----------- | 

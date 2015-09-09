@@ -13,7 +13,7 @@ There are a few cron-scripts that handle the [automation of imports and database
 
 ## Database Scheme
 
-There's a strict table naming syntax for the crossmatch-catalogues database to help deal with catalogue versioning (as updated versions of out crossmatch catalogues are released) and to help ease the burden of modifying crossmatch algorithms employed.
+There's a [strict table naming syntax for the crossmatch-catalogues](Crossmatch-Catalogues Database Scheme) database to help deal with catalogue versioning (as updated versions of out crossmatch catalogues are released) and to help ease the burden of modifying crossmatch algorithms employed.
 
 
 ## Extra Notes

@@ -1,10 +1,10 @@
-Last Updated 2015-09-09 16:18  
+Last Updated 2015-09-11 15:41  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | <sub>tcs_cat_guide_star_catalogue_v2_3</sub> | <sub>[Guide Star Catalogue 2.3](http://gsss.stsci.edu/Catalogs/GSC/GSC2/gsc23/gsc23_release_notes.htm)</sub> | <sub>[STScI, 2006](http://gsss.stsci.edu/Catalogs/GSC/GSC2/gsc23/gsc23_release_notes.htm)</sub> | <sub>945,569,477</sub> | <sub>[✓](http://cdsarc.u-strasbg.fr/viz-bin/VizieR?-source=I/305)</sub> | <sub></sub> | <sub>stars</sub> |
 | <sub>tcs_cat_ps1_ubercal_stars_v1</sub> | <sub>[PS1 Ubercal Star Catalogue](-)</sub> | <sub>[magnier et al. 2013](http://ipp.ifa.hawaii.edu/docs/photladder-1206.20130301.pdf)</sub> | <sub>706,861,417</sub> | <sub></sub> | <sub></sub> | <sub>stars</sub> |
-| <sub>tcs_cat_sdss_photo_stars_galaxies_dr12</sub> | <sub>[SDSS DR12 Stars and Galaxies from PhotoObjAll Table](http://www.sdss.org/dr12/)</sub> | <sub>[Alam et al. 2015](http://arxiv.org/abs/1501.00963)</sub> | <sub>474,039,670</sub> | <sub></sub> | <sub></sub> | <sub>stars, galaxies</sub> |
+| <sub>tcs_cat_sdss_photo_stars_galaxies_dr12</sub> | <sub>[SDSS DR12 Stars and Galaxies from PhotoObjAll Table](http://www.sdss.org/dr12/)</sub> | <sub>[Alam et al. 2015](http://arxiv.org/abs/1501.00963)</sub> | <sub>474,039,669</sub> | <sub></sub> | <sub></sub> | <sub>stars, galaxies</sub> |
 | <sub>tcs_cat_2mass_psc_final</sub> | <sub>[2MASS Point Source Catalogue](http://www.ipac.caltech.edu/2mass/releases/allsky/)</sub> | <sub>[2MASS webpages](http://www.ipac.caltech.edu/2mass/releases/allsky/#moreinfo)</sub> | <sub>470,992,970</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=II/246/out)</sub> | <sub>✓</sub> | <sub>stars</sub> |
 | <sub>tcs_cat_sdss_spect_galaxies_qsos_dr12</sub> | <sub>[SDSS DR12 Galaxies and QSOs from specObjAll table](http://www.sdss.org/dr12/)</sub> | <sub>[Alam et al. 2015](http://arxiv.org/abs/1501.00963)</sub> | <sub>3,050,811</sub> | <sub></sub> | <sub></sub> | <sub>galaxies, QSOs</sub> |
 | <sub>tcs_cat_2mass_xsc_final</sub> | <sub>[2MASS Extended Source Catalogue](http://www.ipac.caltech.edu/2mass/releases/allsky/)</sub> | <sub>[2MASS webpages](http://www.ipac.caltech.edu/2mass/releases/allsky/#moreinfo)</sub> | <sub>1,647,599</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=VII/233/xsc)</sub> | <sub>✓</sub> | <sub>galaxies, agn</sub> |

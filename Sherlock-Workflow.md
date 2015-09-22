@@ -1,5 +1,7 @@
 ![](https://i.imgur.com/TaGi9pb.png)
 
+[zoom](https://camo.githubusercontent.com/dd84c3c74b99d24d1343a9ab29ca289ee2f16c9f/68747470733a2f2f692e696d6775722e636f6d2f546147693970622e706e67)
+
 ## NED Stream Updater
 
 The settings in the settings file relating to the NED stream are:
@@ -87,4 +89,3 @@ If transients are:
 they are all given the same top level ranking for classifcation. After this catalogue weights come into effect to determine the orders of classifications. The catalogue weights are found in the `tcs_helper_catalogue_tables_info` table of the catalogues database and give an indication of the accuracy of the classifications of sources in the catalogue. For example the `tcs_cat_sdss_spect_galaxies_qsos_dr12` is given a greater weight than `tcs_cat_sdss_photo_stars_galaxies_dr12` as classifcations of the objects based on spectral observations is more accurate than photometry alone.
 
 Once the classifcations for each individual transient are ranked, a final, ordered classifcation listing is given to the transient within its original database table. For example `SN/VARIABLE STAR` means the the transient is most likely a SN but may also be a variable star.
-

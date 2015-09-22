@@ -1,3 +1,5 @@
+![](https://i.imgur.com/TaGi9pb.png)
+
 ## NED Stream Updater
 
 The settings in the settings file relating to the NED stream are:

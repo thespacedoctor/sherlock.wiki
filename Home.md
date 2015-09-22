@@ -1,5 +1,20 @@
 # Sherlock Wiki
 
+## Matching
+
+Use the `sherlock` command to match new transient objects in a transients database. Once your settings file is in order all you have to do is run `sherlock match --update` to update your transients database with new classifications.
+
+```bash
+Usage:
+    sherlock match [--update] [-s <pathToSettingsFile>]
+    sherlock clean [-s <pathToSettingsFile>]
+    sherlock wiki [-s <pathToSettingsFile>]
+
+    -h, --help            show this help message
+    -s, --settings        the settings file
+    -u, --update          update the transient database with new classifications and crossmatches
+```
+
 ## Importing Catalogues and Data-Streams
 
 Using the `sherlock-import` command it's possible to **import and update various catalogues and data-streams** including Milliquas, Veron AGN and the NED-D catalogues. [See here for details](Catalogue Importers). 

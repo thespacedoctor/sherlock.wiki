@@ -1,4 +1,4 @@
-Last Updated 2015-09-11 15:53  
+Last Updated 2015-09-30 11:26  
 
 | <sub>View Name</sub> | <sub>Number Rows</sub> | <sub>Object Type</sub> |
 | :--- | :--- | :--- |
@@ -14,5 +14,9 @@ Last Updated 2015-09-11 15:53
 | <sub>tcs_view_agn_veron_v13</sub> | <sub>168,944</sub> | <sub>agn</sub> |
 | <sub>tcs_view_galaxy_ned_d_v10_2_0</sub> | <sub>24,745</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_galaxy_kepler_k2</sub> | <sub>11,905</sub> | <sub>galaxy</sub> |
+| <sub>tcs_view_other_ned_stream</sub> | <sub>3,373</sub> | <sub>other</sub> |
+| <sub>tcs_view_galaxy_ned_stream</sub> | <sub>2,863</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_cv_downes_cataclysmic_variables_final</sub> | <sub>1,830</sub> | <sub>cv</sub> |
 | <sub>tcs_view_cb_ritter_cataclysmic_binaries_v7_21</sub> | <sub>1,721</sub> | <sub>cb</sub> |
+| <sub>tcs_view_star_ned_stream</sub> | <sub>1,013</sub> | <sub>star</sub> |
+| <sub>tcs_view_agn_ned_stream</sub> | <sub>16</sub> | <sub>agn</sub> |

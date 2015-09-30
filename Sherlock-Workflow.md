@@ -84,7 +84,7 @@ If transients are:
 
 * within 1.0 arc of source, or
 * a SN within 20 kpc of host, or
-* a SN within 1.5 times the semi-major axis of the host
+* a SN within 1.2 times the semi-major axis of the host
 
 they are all given the same top level ranking for classifcation. After this catalogue weights come into effect to determine the orders of classifications. The catalogue weights are found in the `tcs_helper_catalogue_tables_info` table of the catalogues database and give an indication of the accuracy of the classifications of sources in the catalogue. For example the `tcs_cat_sdss_spect_galaxies_qsos_dr12` is given a greater weight than `tcs_cat_sdss_photo_stars_galaxies_dr12` as classifcations of the objects based on spectral observations is more accurate than photometry alone.
 

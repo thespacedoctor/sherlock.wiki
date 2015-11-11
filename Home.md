@@ -15,7 +15,7 @@ Usage:
     -u, --update          update the transient database with new classifications and crossmatches
 ```
 
-Here is a detailed walkthrough of the matching workflow.
+Here is a [detailed walkthrough of the matching workflow](Sherlock Workflow).
 
 ## Importing Catalogues and Data-Streams
 

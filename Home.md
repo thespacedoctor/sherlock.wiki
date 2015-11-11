@@ -15,6 +15,8 @@ Usage:
     -u, --update          update the transient database with new classifications and crossmatches
 ```
 
+Here is a detailed walkthrough of the matching workflow.
+
 ## Importing Catalogues and Data-Streams
 
 Using the `sherlock-import` command it's possible to **import and update various catalogues and data-streams** including Milliquas, Veron AGN and the NED-D catalogues. [See here for details](Catalogue Importers). 

@@ -35,6 +35,7 @@ There's a [strict table naming syntax for the crossmatch-catalogues](Crossmatch-
 
 ## Extra Notes
 
-[Notes on Connecting to the Databases](Notes on Connecting to the Databases)
-[State of Code Before Refactoring](State of Code Before Refactoring)  
-[The Refactored the Code](Refactoring the Code)  
+* [Automation](Automation)
+* [Notes on Connecting to the Databases](Notes on Connecting to the Databases)  
+* [State of Code Before Refactoring](State of Code Before Refactoring)    
+* [The Refactored the Code](Refactoring the Code)    

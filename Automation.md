@@ -1,4 +1,7 @@
-There are various cron-scripts that run on PESSTO-VM03 to automate some tasks. There tasks include the updating of data-streams into the crossmatch-catalogues database and the updates of certain helper tables in the crossmatch-catalogues database.
+There are various cron-scripts that run on PESSTO-VM03 to automate some tasks. These tasks include 
+
+* updating of data-streams into the crossmatch-catalogues database and 
+* the updates of certain helper tables in the crossmatch-catalogues database.
 
 Currently there are scripts running every:
 

@@ -82,9 +82,9 @@ As before, all matches are recorded in the `tcs_cross_matches` table.
 
 If transients are found:
 
-* within 1.0 arc of source, or
-* within 20 kpc of host galaxy, or
-* within 1.2 times the semi-major axis of the host
+* within 2.0 arc of source, **OR**
+* within 20 kpc of host galaxy **AND** assigned a SN classification, **OR**
+* within 1.2 times the semi-major axis of the host **AND** assigned a SN classification
 
 they are all given the same top level ranking for classification. After this catalogue weights come into effect to determine the orders of classifications. The catalogue weights are found in the [`tcs_helper_catalogue_tables_info`](Crossmatch Catalogue Tables) table of the catalogues database and give an indication of the accuracy of the classifications of sources in the catalogue. For example the `tcs_cat_sdss_spect_galaxies_qsos_dr12` is given a greater weight than `tcs_cat_sdss_photo_stars_galaxies_dr12` as classifications of the objects based on spectral observations is more accurate than photometry alone.
 

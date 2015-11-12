@@ -15,6 +15,8 @@ Usage:
     -u, --update          update the transient database with new classifications and crossmatches
 ```
 
+Here's a [detailed walkthrough of the matching workflow](Sherlock Workflow).
+
 ## Importing Catalogues and Data-Streams
 
 Using the `sherlock-import` command it's possible to **import and update various catalogues and data-streams** including Milliquas, Veron AGN and the NED-D catalogues. [See here for details](Catalogue Importers). 
@@ -30,11 +32,12 @@ There are a few cron-scripts that handle the [automation of imports and database
 
 There's a [strict table naming syntax for the crossmatch-catalogues](Crossmatch-Catalogues Database Scheme) database to help deal with catalogue versioning (as updated versions of out crossmatch catalogues are released) and to help ease the burden of modifying crossmatch algorithms employed.
 
-[See here for an up-to-date list of the crossmatch-catalogues](Crossmatch Catalogue Tables).
+[See here for an up-to-date list of the crossmatch-catalogues](Crossmatch Catalogue Tables) and the [views](Crossmatch Catalogue Views) found on those tables.
 
 
 ## Extra Notes
 
-[Notes on Connecting to the Databases](Notes on Connecting to the Databases)
-[State of Code Before Refactoring](State of Code Before Refactoring)  
-[The Refactored the Code](Refactoring the Code)  
+* [Automation](Automation)
+* [Notes on Connecting to the Databases](Notes on Connecting to the Databases)  
+* [State of Code Before Refactoring](State of Code Before Refactoring)    
+* [The Refactored the Code](Refactoring the Code)    

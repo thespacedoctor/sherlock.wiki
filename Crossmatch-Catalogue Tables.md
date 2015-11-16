@@ -1,4 +1,4 @@
-Last Updated 2015-11-16 18:23  
+Last Updated 2015-11-16 18:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -25,7 +25,7 @@ Last Updated 2015-11-16 18:23
 | <sub>tcs_cat_asassn_transients_survey_stream</sub> | <sub>[The all-transients stream from ASASSN](http://www.astronomy.ohio-state.edu/~assassin/transients.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>876</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_tocp_pages_stream</sub> | <sub>[Candidate from TOCP pages](http://www.cbat.eps.harvard.edu/unconf/tocp.html)</sub> | <sub>[TOCP page](http://www.cbat.eps.harvard.edu/unconf/tocp.html)</sub> | <sub>793</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_crts_sss_survey_stream</sub> | <sub>[Transients from CRTS - SSS](http://nesssi.cacr.caltech.edu/SSS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>694</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
-| <sub>tcs_cat_ogle_survey_stream</sub> | <sub>[SN candidates from the OGLE survey](http://ogle.astrouw.edu.pl/ogle4/transients/)</sub> | <sub>[OGLE Pages](http://ogle.astrouw.edu.pl/)</sub> | <sub>633</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
+| <sub>tcs_cat_ogle_survey_stream</sub> | <sub>[SN candidates from the OGLE survey](http://ogle.astrouw.edu.pl/ogle4/transients/)</sub> | <sub>[OGLE Pages](http://ogle.astrouw.edu.pl/)</sub> | <sub>634</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_pessto_marshall_user_added_stream</sub> | <sub>[SN candidates from PESSTO users](http://www.pessto.org/marshall/transients)</sub> | <sub>[PESSTO Pages](http://www.pessto.org/)</sub> | <sub>453</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_asassn_supernova_survey_stream</sub> | <sub>[The potential SN stream from ASASSN](http://www.astronomy.ohio-state.edu/~assassin/sn_list.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>241</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_master_survey_stream</sub> | <sub>[SNe from MASTER survey](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>[MASTER Pages](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>204</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |

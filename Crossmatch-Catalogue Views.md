@@ -1,4 +1,4 @@
-Last Updated 2015-11-21 00:07  
+Last Updated 2015-11-21 00:23  
 
 | <sub>View Name</sub> | <sub>Number Rows</sub> | <sub>Object Type</sub> |
 | :--- | :--- | :--- |
@@ -6,11 +6,11 @@ Last Updated 2015-11-21 00:07
 | <sub>tcs_view_star_ps1_ubercal_stars_v1</sub> | <sub>706,861,417</sub> | <sub>star</sub> |
 | <sub>tcs_view_galaxy_sdss_photo_stars_galaxies_dr12</sub> | <sub>267,148,450</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_star_sdss_photo_stars_galaxies_dr12</sub> | <sub>206,891,217</sub> | <sub>star</sub> |
-| <sub>tcs_view_all_ned_stream</sub> | <sub>11,933,290</sub> | <sub>all</sub> |
-| <sub>tcs_view_galaxy_ned_stream</sub> | <sub>5,659,672</sub> | <sub>galaxy</sub> |
+| <sub>tcs_view_all_ned_stream</sub> | <sub>11,933,353</sub> | <sub>all</sub> |
+| <sub>tcs_view_galaxy_ned_stream</sub> | <sub>5,659,710</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_star_ned_stream</sub> | <sub>4,068,916</sub> | <sub>star</sub> |
 | <sub>tcs_view_galaxy_sdss_spect_galaxies_qsos_dr12</sub> | <sub>2,273,977</sub> | <sub>galaxy</sub> |
-| <sub>tcs_view_other_ned_stream</sub> | <sub>2,184,743</sub> | <sub>other</sub> |
+| <sub>tcs_view_other_ned_stream</sub> | <sub>2,184,768</sub> | <sub>other</sub> |
 | <sub>tcs_view_galaxy_2mass_xsc_final</sub> | <sub>1,647,599</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_agn_milliquas_v4_5</sub> | <sub>1,153,111</sub> | <sub>agn</sub> |
 | <sub>tcs_view_qso_sdss_spect_galaxies_qsos_dr12</sub> | <sub>462,410</sub> | <sub>qso</sub> |

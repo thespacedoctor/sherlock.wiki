@@ -1,9 +1,9 @@
-Last Updated 2015-12-05 16:07  
+Last Updated 2015-12-05 16:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Objects</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | <sub>tcs_cat_ned_stream</sub> | <sub>[A stream of NED sources -- built as transients matched again](https://ned.ipac.caltech.edu/)</sub> | <sub>[NED Webpages](https://ned.ipac.caltech.edu/)</sub> | <sub>11,941,011</sub> | <sub>multiple</sub> |
-| <sub>tcs_cat_atel_coordinates_stream</sub> | <sub>[Coordinates parsed from ATels](http://www.astronomerstelegram.org/)</sub> | <sub>[ATel Pages](http://www.astronomerstelegram.org/)</sub> | <sub>5,701</sub> | <sub>multiple</sub> |
+| <sub>tcs_cat_atel_coordinates_stream</sub> | <sub>[Coordinates parsed from ATels](http://www.astronomerstelegram.org/)</sub> | <sub>[ATel Pages](http://www.astronomerstelegram.org/)</sub> | <sub>5,703</sub> | <sub>multiple</sub> |
 | <sub>tcs_cat_crts_mls_survey_stream</sub> | <sub>[Transients from CRTS - MLS](http://nesssi.cacr.caltech.edu/MLS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>5,092</sub> | <sub>multiple</sub> |
 | <sub>tcs_cat_crts_css_survey_stream</sub> | <sub>[Transients from CRTS - CSS](http://nesssi.cacr.caltech.edu/catalina/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>4,895</sub> | <sub>multiple</sub> |
 | <sub>tcs_cat_bright_sn_list_stream</sub> | <sub>[SNe in the Bright Supernova List](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>[Bright SN Pages](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>4,668</sub> | <sub>SNe</sub> |
@@ -13,7 +13,7 @@ Last Updated 2015-12-05 16:07
 | <sub>tcs_cat_asassn_transients_survey_stream</sub> | <sub>[The all-transients stream from ASASSN](http://www.astronomy.ohio-state.edu/~assassin/transients.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>878</sub> | <sub>multiple</sub> |
 | <sub>tcs_cat_tocp_pages_stream</sub> | <sub>[Candidate from TOCP pages](http://www.cbat.eps.harvard.edu/unconf/tocp.html)</sub> | <sub>[TOCP page](http://www.cbat.eps.harvard.edu/unconf/tocp.html)</sub> | <sub>795</sub> | <sub>multiple</sub> |
 | <sub>tcs_cat_crts_sss_survey_stream</sub> | <sub>[Transients from CRTS - SSS](http://nesssi.cacr.caltech.edu/SSS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>694</sub> | <sub>multiple</sub> |
-| <sub>tcs_cat_ogle_survey_stream</sub> | <sub>[SN candidates from the OGLE survey](http://ogle.astrouw.edu.pl/ogle4/transients/)</sub> | <sub>[OGLE Pages](http://ogle.astrouw.edu.pl/)</sub> | <sub>651</sub> | <sub>SN Candidates</sub> |
+| <sub>tcs_cat_ogle_survey_stream</sub> | <sub>[SN candidates from the OGLE survey](http://ogle.astrouw.edu.pl/ogle4/transients/)</sub> | <sub>[OGLE Pages](http://ogle.astrouw.edu.pl/)</sub> | <sub>652</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_pessto_marshall_user_added_stream</sub> | <sub>[SN candidates from PESSTO users](http://www.pessto.org/marshall/transients)</sub> | <sub>[PESSTO Pages](http://www.pessto.org/)</sub> | <sub>453</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_asassn_supernova_survey_stream</sub> | <sub>[The potential SN stream from ASASSN](http://www.astronomy.ohio-state.edu/~assassin/sn_list.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>241</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_master_survey_stream</sub> | <sub>[SNe from MASTER survey](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>[MASTER Pages](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>204</sub> | <sub>SN Candidates</sub> |

@@ -1,4 +1,4 @@
-Last Updated 2015-12-09 18:23  
+Last Updated 2015-12-09 18:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -17,7 +17,7 @@ Last Updated 2015-12-09 18:23
 | <sub>tcs_cat_crts_mls_survey_stream</sub> | <sub>[Transients from CRTS - MLS](http://nesssi.cacr.caltech.edu/MLS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>5,112</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_crts_css_survey_stream</sub> | <sub>[Transients from CRTS - CSS](http://nesssi.cacr.caltech.edu/catalina/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>4,911</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_bright_sn_list_stream</sub> | <sub>[SNe in the Bright Supernova List](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>[Bright SN Pages](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>4,701</sub> | <sub></sub> | <sub></sub> | <sub>SNe</sub> | <sub>None</sub> |
-| <sub>tcs_cat_panstarrs_survey_stream</sub> | <sub>[SN candidates from PSST](http://star.pst.qub.ac.uk/sne/ps13pi/psdb/)</sub> | <sub>[PS1 Transient ](http://star.pst.qub.ac.uk/ps1threepi/psdb/)</sub> | <sub>4,281</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
+| <sub>tcs_cat_panstarrs_survey_stream</sub> | <sub>[SN candidates from PSST](http://star.pst.qub.ac.uk/sne/ps13pi/psdb/)</sub> | <sub>[PS1 Transient ](http://star.pst.qub.ac.uk/ps1threepi/psdb/)</sub> | <sub>4,348</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_lsq_survey_stream</sub> | <sub>[SN candidates from LSQ](http://hep.yale.edu/lasillaquest)</sub> | <sub>[The La Silla-QUEST Low Redshift Supernova Survey](http://www.jstor.org/stable/pdfplus/10.1086/671198.pdf?acceptTC=true)</sub> | <sub>3,031</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_downes_cataclysmic_variables_final</sub> | <sub>[Catalog and Atlas of Cataclysmic Variables](https://archive.stsci.edu/prepds/cvcat/)</sub> | <sub>[Downeset al. 2001](http://arxiv.org/abs/astro-ph/0102302)</sub> | <sub>1,830</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR?-source=V/123)</sub> | <sub></sub> | <sub>CVs</sub> | <sub>10</sub> |
 | <sub>tcs_cat_ritter_cataclysmic_binaries_v7_21</sub> | <sub>[Cataclysmic Binaries Catalog](https://heasarc.gsfc.nasa.gov/W3Browse/all/rittercv.html)</sub> | <sub>[Ritter H., Kolb U. 2014](http://www.mpa-garching.mpg.de/RKcat/Ritter_CVs_2013_01.pdf)</sub> | <sub>1,721</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR?-source=B%2Fcb)</sub> | <sub></sub> | <sub>CVs, LMXB</sub> | <sub>10</sub> |

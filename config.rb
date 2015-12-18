@@ -13,6 +13,7 @@
 Gollum::Page.send :remove_const, :FORMAT_NAMES if defined? Gollum::Page::FORMAT_NAMES
 # limit to one format
 Gollum::Page::FORMAT_NAMES = { :markdown  => "Markdown" }
+base_url = 'http://localhost/apollo/wiki' # Your wiki's base url
 
 =begin
 Valid formats are:
@@ -66,6 +67,8 @@ options = {
   # Specify committer e-mail as just the user e-mail
   :author_email => Proc.new { |user| user.email }
 }
+
+options[:authorized_users] = ["dry", "example1@example.org", "example2@example.org"]
 
 # :omnigollum options *must* be set before the Omnigollum extension is registered
 Precious::App.set(:omnigollum, options)

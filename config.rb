@@ -45,19 +45,13 @@ Precious::App.set(:environment, :production)
 
 # Setup Omniauth via Omnigollum.
 require 'omnigollum'
-require 'omniauth-ldap'
+require 'omniauth-google-oauth2'
+
 
 options = {
   # OmniAuth::Builder block is passed as a proc
   :providers => Proc.new do
-    provider :ldap,
-      :host => '127.0.0.1',
-      :port => 389,
-      :method => :plain,
-      :base => 'dc=example,dc=com',
-      :uid => 'uid',
-      :bind_dn => 'cn=manager,dc=example,dc=com',
-      :password => 'password'
+    provider :google_oauth2, "621317204570-m4bcdj3jhn3m7g7s6ap9or6hr4usf5q9.apps.googleusercontent.com","L4zODtbu28B1b0BTvMj3bg-b"
   end,
   :dummy_auth => false,
   # Make the entire wiki private
@@ -68,7 +62,7 @@ options = {
   :author_email => Proc.new { |user| user.email }
 }
 
-options[:authorized_users] = ["dry", "example1@example.org", "example2@example.org"]
+options[:authorized_users] = ["davidrobertyoung@gmail.com"]
 
 # :omnigollum options *must* be set before the Omnigollum extension is registered
 Precious::App.set(:omnigollum, options)

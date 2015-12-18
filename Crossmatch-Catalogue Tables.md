@@ -1,4 +1,4 @@
-Last Updated 2015-12-18 15:23  
+Last Updated 2015-12-18 15:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -16,7 +16,7 @@ Last Updated 2015-12-18 15:23
 | <sub>tcs_cat_atel_coordinates_stream</sub> | <sub>[Coordinates parsed from ATels](http://www.astronomerstelegram.org/)</sub> | <sub>[ATel Pages](http://www.astronomerstelegram.org/)</sub> | <sub>5,781</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_crts_mls_survey_stream</sub> | <sub>[Transients from CRTS - MLS](http://nesssi.cacr.caltech.edu/MLS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>5,166</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_crts_css_survey_stream</sub> | <sub>[Transients from CRTS - CSS](http://nesssi.cacr.caltech.edu/catalina/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>4,925</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
-| <sub>tcs_cat_bright_sn_list_stream</sub> | <sub>[SNe in the Bright Supernova List](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>[Bright SN Pages](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>4,885</sub> | <sub></sub> | <sub></sub> | <sub>SNe</sub> | <sub>None</sub> |
+| <sub>tcs_cat_bright_sn_list_stream</sub> | <sub>[SNe in the Bright Supernova List](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>[Bright SN Pages](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>4,888</sub> | <sub></sub> | <sub></sub> | <sub>SNe</sub> | <sub>None</sub> |
 | <sub>tcs_cat_panstarrs_survey_stream</sub> | <sub>[SN candidates from PSST](http://star.pst.qub.ac.uk/sne/ps13pi/psdb/)</sub> | <sub>[PS1 Transient ](http://star.pst.qub.ac.uk/ps1threepi/psdb/)</sub> | <sub>4,567</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_lsq_survey_stream</sub> | <sub>[SN candidates from LSQ](http://hep.yale.edu/lasillaquest)</sub> | <sub>[The La Silla-QUEST Low Redshift Supernova Survey](http://www.jstor.org/stable/pdfplus/10.1086/671198.pdf?acceptTC=true)</sub> | <sub>3,031</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_downes_cataclysmic_variables_final</sub> | <sub>[Catalog and Atlas of Cataclysmic Variables](https://archive.stsci.edu/prepds/cvcat/)</sub> | <sub>[Downeset al. 2001](http://arxiv.org/abs/astro-ph/0102302)</sub> | <sub>1,830</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR?-source=V/123)</sub> | <sub></sub> | <sub>CVs</sub> | <sub>10</sub> |

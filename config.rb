@@ -39,7 +39,6 @@ wiki_options = {
   :allow_uploads => true,
   :allow_editing => true
 }
-wiki_options[:base_path] = '/apollo/wiki'
 Precious::App.set(:wiki_options, wiki_options)
 
 # Set as Sinatra environment as production (no stack traces)

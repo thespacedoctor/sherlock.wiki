@@ -13,7 +13,6 @@
 Gollum::Page.send :remove_const, :FORMAT_NAMES if defined? Gollum::Page::FORMAT_NAMES
 # limit to one format
 Gollum::Page::FORMAT_NAMES = { :markdown  => "Markdown" }
-base_url = 'http://localhost/apollo/wiki' # Your wiki's base url
 
 =begin
 Valid formats are:
@@ -29,8 +28,10 @@ Valid formats are:
 =end
 
 # Specify the path to the Wiki.
-gollum_path = '/home/gollum/wiki'
+gollum_path = '/Users/Dave/Dropbox/notes/gh-wikis/sherlock.wiki'
 Precious::App.set(:gollum_path, gollum_path)
+
+
 
 # Specify the wiki options.
 wiki_options = {
@@ -38,6 +39,7 @@ wiki_options = {
   :allow_uploads => true,
   :allow_editing => true
 }
+wiki_options[:base_path] = '/apollo/wiki'
 Precious::App.set(:wiki_options, wiki_options)
 
 # Set as Sinatra environment as production (no stack traces)

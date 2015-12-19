@@ -1,4 +1,8 @@
+<<<<<<< b31263ac4fbdb40845d83a2feb6819deb859f72c
 Last Updated 2015-12-19 00:37  
+=======
+Last Updated 2015-12-19 01:37  
+>>>>>>> auto added
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

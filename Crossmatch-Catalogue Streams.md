@@ -1,4 +1,4 @@
-Last Updated 2016-03-03 16:07  
+Last Updated 2016-03-03 16:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Objects</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -15,7 +15,7 @@ Last Updated 2016-03-03 16:07
 | <sub>tcs_cat_ogle_survey_stream</sub> | <sub>[SN candidates from the OGLE survey](http://ogle.astrouw.edu.pl/ogle4/transients/)</sub> | <sub>[OGLE Pages](http://ogle.astrouw.edu.pl/)</sub> | <sub>726</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_crts_sss_survey_stream</sub> | <sub>[Transients from CRTS - SSS](http://nesssi.cacr.caltech.edu/SSS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>694</sub> | <sub>multiple</sub> |
 | <sub>tcs_cat_pessto_marshall_user_added_stream</sub> | <sub>[SN candidates from PESSTO users](http://www.pessto.org/marshall/transients)</sub> | <sub>[PESSTO Pages](http://www.pessto.org/)</sub> | <sub>487</sub> | <sub>SN Candidates</sub> |
-| <sub>tcs_cat_asassn_supernova_survey_stream</sub> | <sub>[The potential SN stream from ASASSN](http://www.astronomy.ohio-state.edu/~assassin/sn_list.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>302</sub> | <sub>SN Candidates</sub> |
+| <sub>tcs_cat_asassn_supernova_survey_stream</sub> | <sub>[The potential SN stream from ASASSN](http://www.astronomy.ohio-state.edu/~assassin/sn_list.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>304</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_master_survey_stream</sub> | <sub>[SNe from MASTER survey](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>[MASTER Pages](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>215</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_skymapper_survey_stream</sub> | <sub>[SN candidates from SkyMapper](http://www.mso.anu.edu.au/skymapper/smt/accounts/login/?next=/skymapper/smt/external/pessto/)</sub> | <sub>[SkyMapper Pages](http://rsaa.anu.edu.au/observatories/telescopes/skymapper-telescope)</sub> | <sub>23</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_chase_survey_stream</sub> | <sub>[SN candidates from CHASE survey](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>[CHASE Pages](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>3</sub> | <sub>SN Candidates</sub> |

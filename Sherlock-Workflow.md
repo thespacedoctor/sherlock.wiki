@@ -68,7 +68,7 @@ The code performs a cone-search on `database table` using the `angular radius ar
 
 ### Physical Separation Search
 
-If the `physical radius kpc` key is found in the conesearch module then a physical separation search is perfomed. First of all an angular cone-search is performed at the coordinates using a suitably large search radius. After this a futher search is done on the physical distance parameters returned (distance, physical separation distance, semi-major axis length ...) for each match.
+If the `physical radius kpc` key is found in the conesearch module then a physical separation search is performed. First of all an angular cone-search is performed at the coordinates using a suitably large search radius. After this a further search is done on the physical distance parameters returned (distance, physical separation distance, semi-major axis length ...) for each match.
 
 A physical match is found if:
 

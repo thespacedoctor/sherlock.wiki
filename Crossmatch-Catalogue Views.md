@@ -1,4 +1,4 @@
-Last Updated 2016-03-11 00:23  
+Last Updated 2016-03-11 00:37  
 
 | <sub>View Name</sub> | <sub>Number Rows</sub> | <sub>Object Type</sub> |
 | :--- | :--- | :--- |
@@ -8,9 +8,9 @@ Last Updated 2016-03-11 00:23
 | <sub>tcs_view_galaxy_sdss_photo_stars_galaxies_dr12</sub> | <sub>267,148,450</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_star_sdss_photo_stars_galaxies_dr12</sub> | <sub>206,891,217</sub> | <sub>star</sub> |
 | <sub>tcs_view_all_ned_stream</sub> | <sub>13,734,849</sub> | <sub>all</sub> |
-| <sub>tcs_view_galaxy_ned_stream</sub> | <sub>6,600,764</sub> | <sub>galaxy</sub> |
-| <sub>tcs_view_star_ned_stream</sub> | <sub>4,567,603</sub> | <sub>star</sub> |
-| <sub>tcs_view_other_ned_stream</sub> | <sub>2,542,822</sub> | <sub>other</sub> |
+| <sub>tcs_view_galaxy_ned_stream</sub> | <sub>6,601,807</sub> | <sub>galaxy</sub> |
+| <sub>tcs_view_star_ned_stream</sub> | <sub>4,568,099</sub> | <sub>star</sub> |
+| <sub>tcs_view_other_ned_stream</sub> | <sub>2,542,833</sub> | <sub>other</sub> |
 | <sub>tcs_view_galaxy_sdss_spect_galaxies_qsos_dr12</sub> | <sub>2,273,977</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_galaxy_2mass_xsc_final</sub> | <sub>1,647,599</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_agn_milliquas_v4_5</sub> | <sub>1,153,111</sub> | <sub>agn</sub> |
@@ -18,7 +18,7 @@ Last Updated 2016-03-11 00:23
 | <sub>tcs_view_star_2mass_psc_final</sub> | <sub>453,385</sub> | <sub>star</sub> |
 | <sub>tcs_view_agn_veron_v13</sub> | <sub>168,944</sub> | <sub>agn</sub> |
 | <sub>tcs_view_galaxy_ned_d_v10_2_0</sub> | <sub>24,745</sub> | <sub>galaxy</sub> |
-| <sub>tcs_view_agn_ned_stream</sub> | <sub>15,720</sub> | <sub>agn</sub> |
+| <sub>tcs_view_agn_ned_stream</sub> | <sub>15,722</sub> | <sub>agn</sub> |
 | <sub>tcs_view_galaxy_kepler_k2</sub> | <sub>11,905</sub> | <sub>galaxy</sub> |
 | <sub>tcs_view_cv_downes_cataclysmic_variables_final</sub> | <sub>1,830</sub> | <sub>cv</sub> |
 | <sub>tcs_view_cb_ritter_cataclysmic_binaries_v7_21</sub> | <sub>1,721</sub> | <sub>cb</sub> |

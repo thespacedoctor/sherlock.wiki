@@ -1,4 +1,4 @@
-Last Updated 2016-04-08 09:23  
+Last Updated 2016-04-08 09:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -29,5 +29,5 @@ Last Updated 2016-04-08 09:23
 | <sub>tcs_cat_pessto_marshall_user_added_stream</sub> | <sub>[PESSTO SN Candidates](http://www.pessto.org/marshall/transients)</sub> | <sub>[PESSTO Pages](http://www.pessto.org/)</sub> | <sub>488</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_asassn_supernova_survey_stream</sub> | <sub>[ASASSN SN Candidate stream](http://www.astronomy.ohio-state.edu/~assassin/sn_list.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>317</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_master_survey_stream</sub> | <sub>[MASTER SN Candidates](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>[MASTER Pages](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>215</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
-| <sub>tcs_cat_skymapper_survey_stream</sub> | <sub>[SkyMapper SN Candidates](http://www.mso.anu.edu.au/skymapper/smt/accounts/login/?next=/skymapper/smt/external/pessto/)</sub> | <sub>[SkyMapper Pages](http://rsaa.anu.edu.au/observatories/telescopes/skymapper-telescope)</sub> | <sub>23</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
+| <sub>tcs_cat_skymapper_survey_stream</sub> | <sub>[SkyMapper SN Candidates](http://www.mso.anu.edu.au/skymapper/smt/accounts/login/?next=/skymapper/smt/external/pessto/)</sub> | <sub>[SkyMapper Pages](http://rsaa.anu.edu.au/observatories/telescopes/skymapper-telescope)</sub> | <sub>29</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_chase_survey_stream</sub> | <sub>[CHASE SN Candidates](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>[CHASE Pages](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>3</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |

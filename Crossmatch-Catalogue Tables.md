@@ -1,4 +1,4 @@
-Last Updated 2016-04-11 19:07  
+Last Updated 2016-04-11 19:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -22,7 +22,7 @@ Last Updated 2016-04-11 19:07
 | <sub>tcs_cat_downes_cataclysmic_variables_final</sub> | <sub>[Downes Catalog and Atlas of Cataclysmic Variables](https://archive.stsci.edu/prepds/cvcat/)</sub> | <sub>[Downeset al. 2001](http://arxiv.org/abs/astro-ph/0102302)</sub> | <sub>1,830</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR?-source=V/123)</sub> | <sub></sub> | <sub>CVs</sub> | <sub>10</sub> |
 | <sub>tcs_cat_ritter_cataclysmic_binaries_v7_21</sub> | <sub>[Ritter Cataclysmic Binaries Catalog](https://heasarc.gsfc.nasa.gov/W3Browse/all/rittercv.html)</sub> | <sub>[Ritter H., Kolb U. 2014](http://www.mpa-garching.mpg.de/RKcat/Ritter_CVs_2013_01.pdf)</sub> | <sub>1,721</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR?-source=B%2Fcb)</sub> | <sub></sub> | <sub>CVs, LMXB</sub> | <sub>10</sub> |
 | <sub>tcs_cat_ifs_stream</sub> | <sub>[IFS Survey Galaxies](http://www.das.uchile.cl/~lgalbany/GALBANY_PESSTO_ENV)</sub> | <sub>[From Lluis Galbany](http://www.das.uchile.cl/~lgalbany/GALBANY_PESSTO_ENV)</sub> | <sub>1,108</sub> | <sub></sub> | <sub></sub> | <sub>galaxies</sub> | <sub>10</sub> |
-| <sub>tcs_cat_asassn_transients_survey_stream</sub> | <sub>[ASASSN all-transient stream](http://www.astronomy.ohio-state.edu/~assassin/transients.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>1,043</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
+| <sub>tcs_cat_asassn_transients_survey_stream</sub> | <sub>[ASASSN all-transient stream](http://www.astronomy.ohio-state.edu/~assassin/transients.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>1,045</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_tocp_pages_stream</sub> | <sub>[TOCP Page Transients](http://www.cbat.eps.harvard.edu/unconf/tocp.html)</sub> | <sub>[TOCP page](http://www.cbat.eps.harvard.edu/unconf/tocp.html)</sub> | <sub>840</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_ogle_survey_stream</sub> | <sub>[OGLE SN Candidates](http://ogle.astrouw.edu.pl/ogle4/transients/)</sub> | <sub>[OGLE Pages](http://ogle.astrouw.edu.pl/)</sub> | <sub>735</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_crts_sss_survey_stream</sub> | <sub>[CRTS - SSS Transients](http://nesssi.cacr.caltech.edu/SSS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>697</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |

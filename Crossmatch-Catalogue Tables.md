@@ -1,4 +1,4 @@
-Last Updated 2016-04-29 22:07  
+Last Updated 2016-04-29 22:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -6,7 +6,7 @@ Last Updated 2016-04-29 22:07
 | <sub>tcs_cat_ps1_ubercal_stars_v1</sub> | <sub>[PS1 Ubercal Star Catalogue](-)</sub> | <sub>[magnier et al. 2013](http://ipp.ifa.hawaii.edu/docs/photladder-1206.20130301.pdf)</sub> | <sub>706,861,417</sub> | <sub></sub> | <sub></sub> | <sub>stars</sub> | <sub>6</sub> |
 | <sub>tcs_cat_sdss_photo_stars_galaxies_dr12</sub> | <sub>[SDSS DR12 PhotoObjAll Table](http://www.sdss.org/dr12/)</sub> | <sub>[Alam et al. 2015](http://arxiv.org/abs/1501.00963)</sub> | <sub>474,039,669</sub> | <sub></sub> | <sub></sub> | <sub>stars, galaxies</sub> | <sub>7</sub> |
 | <sub>tcs_cat_2mass_psc_final</sub> | <sub>[2MASS Point Source Catalogue](http://www.ipac.caltech.edu/2mass/releases/allsky/)</sub> | <sub>[2MASS webpages](http://www.ipac.caltech.edu/2mass/releases/allsky/#moreinfo)</sub> | <sub>470,992,970</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=II/246/out)</sub> | <sub>✓</sub> | <sub>stars</sub> | <sub>5</sub> |
-| <sub>tcs_cat_ned_stream</sub> | <sub>[NED Stream](https://ned.ipac.caltech.edu/)</sub> | <sub>[NED Webpages](https://ned.ipac.caltech.edu/)</sub> | <sub>14,029,013</sub> | <sub></sub> | <sub>✓</sub> | <sub>multiple</sub> | <sub>8</sub> |
+| <sub>tcs_cat_ned_stream</sub> | <sub>[NED Stream](https://ned.ipac.caltech.edu/)</sub> | <sub>[NED Webpages](https://ned.ipac.caltech.edu/)</sub> | <sub>14,029,040</sub> | <sub></sub> | <sub>✓</sub> | <sub>multiple</sub> | <sub>8</sub> |
 | <sub>tcs_cat_sdss_spect_galaxies_qsos_dr12</sub> | <sub>[SDSS DR12 SpecObjAll table](http://www.sdss.org/dr12/)</sub> | <sub>[Alam et al. 2015](http://arxiv.org/abs/1501.00963)</sub> | <sub>3,050,811</sub> | <sub></sub> | <sub></sub> | <sub>galaxies, QSOs</sub> | <sub>10</sub> |
 | <sub>tcs_cat_2mass_xsc_final</sub> | <sub>[2MASS Extended Source Catalogue](http://www.ipac.caltech.edu/2mass/releases/allsky/)</sub> | <sub>[2MASS webpages](http://www.ipac.caltech.edu/2mass/releases/allsky/#moreinfo)</sub> | <sub>1,647,599</sub> | <sub>[✓](http://vizier.u-strasbg.fr/viz-bin/VizieR-3?-source=VII/233/xsc)</sub> | <sub>✓</sub> | <sub>galaxies</sub> | <sub>5</sub> |
 | <sub>tcs_cat_milliquas_v4_5</sub> | <sub>[Million Quasars (MILLIQUAS) Catalog](https://heasarc.gsfc.nasa.gov/W3Browse/all/milliquas.html)</sub> | <sub>[MILLIQUAS webpage](http://quasars.org/milliquas.htm)</sub> | <sub>1,153,111</sub> | <sub></sub> | <sub></sub> | <sub>QSOs, AGN, BL Lac</sub> | <sub>10</sub> |

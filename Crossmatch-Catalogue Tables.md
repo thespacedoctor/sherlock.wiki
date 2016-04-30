@@ -1,4 +1,4 @@
-Last Updated 2016-04-30 17:07  
+Last Updated 2016-04-30 17:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -15,7 +15,7 @@ Last Updated 2016-04-30 17:07
 | <sub>tcs_cat_kepler_k2</sub> | <sub>[Kepler Galaxy Catalogue](http://keplerscience.arc.nasa.gov/K2/)</sub> | <sub>[-](-)</sub> | <sub>11,905</sub> | <sub></sub> | <sub></sub> | <sub>galaxies</sub> | <sub>7</sub> |
 | <sub>tcs_cat_bright_sn_list_stream</sub> | <sub>[Bright Supernova List](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>[Bright SN Pages](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>7,328</sub> | <sub></sub> | <sub></sub> | <sub>SNe</sub> | <sub>None</sub> |
 | <sub>tcs_cat_panstarrs_survey_stream</sub> | <sub>[PSST SN Candidates](http://star.pst.qub.ac.uk/sne/ps13pi/psdb/)</sub> | <sub>[PS1 Transient ](http://star.pst.qub.ac.uk/ps1threepi/psdb/)</sub> | <sub>6,708</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
-| <sub>tcs_cat_atel_coordinates_stream</sub> | <sub>[ATels Coordinates Table](http://www.astronomerstelegram.org/)</sub> | <sub>[ATel Pages](http://www.astronomerstelegram.org/)</sub> | <sub>6,571</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
+| <sub>tcs_cat_atel_coordinates_stream</sub> | <sub>[ATels Coordinates Table](http://www.astronomerstelegram.org/)</sub> | <sub>[ATel Pages](http://www.astronomerstelegram.org/)</sub> | <sub>6,572</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_crts_mls_survey_stream</sub> | <sub>[CRTS - MLS Transients](http://nesssi.cacr.caltech.edu/MLS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>5,607</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_crts_css_survey_stream</sub> | <sub>[CRTS - CSS Transients](http://nesssi.cacr.caltech.edu/catalina/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>5,182</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_lsq_survey_stream</sub> | <sub>[LSQ SN Candidates](http://hep.yale.edu/lasillaquest)</sub> | <sub>[The La Silla-QUEST Low Redshift Supernova Survey](http://www.jstor.org/stable/pdfplus/10.1086/671198.pdf?acceptTC=true)</sub> | <sub>3,031</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |

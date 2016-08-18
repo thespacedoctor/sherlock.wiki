@@ -1,4 +1,4 @@
-Last Updated 2016-08-18 14:37  
+Last Updated 2016-08-18 15:02  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -28,7 +28,7 @@ Last Updated 2016-08-18 14:37
 | <sub>tcs_cat_crts_sss_survey_stream</sub> | <sub>[CRTS - SSS Transients](http://nesssi.cacr.caltech.edu/SSS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>697</sub> | <sub></sub> | <sub></sub> | <sub>multiple</sub> | <sub>None</sub> |
 | <sub>tcs_cat_pessto_marshall_user_added_stream</sub> | <sub>[PESSTO SN Candidates](http://www.pessto.org/marshall/transients)</sub> | <sub>[PESSTO Pages](http://www.pessto.org/)</sub> | <sub>492</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_asassn_supernova_survey_stream</sub> | <sub>[ASASSN SN Candidate stream](http://www.astronomy.ohio-state.edu/~assassin/sn_list.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>372</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
-| <sub>tcs_cat_master_survey_stream</sub> | <sub>[MASTER SN Candidates](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>[MASTER Pages](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>215</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
+| <sub>tcs_cat_master_survey_stream</sub> | <sub>[MASTER SN Candidates](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>[MASTER Pages](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>286</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_skymapper_survey_stream</sub> | <sub>[SkyMapper SN Candidates](http://www.mso.anu.edu.au/skymapper/smt/accounts/login/?next=/skymapper/smt/external/pessto/)</sub> | <sub>[SkyMapper Pages](http://rsaa.anu.edu.au/observatories/telescopes/skymapper-telescope)</sub> | <sub>62</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_chase_survey_stream</sub> | <sub>[CHASE SN Candidates](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>[CHASE Pages](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>3</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_milliquas_test</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>1</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |

@@ -1,10 +1,10 @@
-Last Updated 2016-08-22 00:24  
+Last Updated 2016-08-22 00:37  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Objects</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | <sub>tcs_cat_ned_stream</sub> | <sub>[NED Stream](https://ned.ipac.caltech.edu/)</sub> | <sub>[NED Webpages](https://ned.ipac.caltech.edu/)</sub> | <sub>14,383,062</sub> | <sub>multiple</sub> |
-| <sub>tcs_cat_bright_sn_list_stream</sub> | <sub>[Bright Supernova List](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>[Bright SN Pages](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>8,971</sub> | <sub>SNe</sub> |
-| <sub>tcs_cat_panstarrs_survey_stream</sub> | <sub>[PSST SN Candidates](http://star.pst.qub.ac.uk/sne/ps13pi/psdb/)</sub> | <sub>[PS1 Transient ](http://star.pst.qub.ac.uk/ps1threepi/psdb/)</sub> | <sub>7,833</sub> | <sub>SN Candidates</sub> |
+| <sub>tcs_cat_bright_sn_list_stream</sub> | <sub>[Bright Supernova List](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>[Bright SN Pages](http://www.rochesterastronomy.org/snimages/)</sub> | <sub>8,974</sub> | <sub>SNe</sub> |
+| <sub>tcs_cat_panstarrs_survey_stream</sub> | <sub>[PSST SN Candidates](http://star.pst.qub.ac.uk/sne/ps13pi/psdb/)</sub> | <sub>[PS1 Transient ](http://star.pst.qub.ac.uk/ps1threepi/psdb/)</sub> | <sub>7,836</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_atel_coordinates_stream</sub> | <sub>[ATels Coordinates Table](http://www.astronomerstelegram.org/)</sub> | <sub>[ATel Pages](http://www.astronomerstelegram.org/)</sub> | <sub>6,925</sub> | <sub>multiple</sub> |
 | <sub>tcs_cat_crts_mls_survey_stream</sub> | <sub>[CRTS - MLS Transients](http://nesssi.cacr.caltech.edu/MLS/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>6,039</sub> | <sub>multiple</sub> |
 | <sub>tcs_cat_crts_css_survey_stream</sub> | <sub>[CRTS - CSS Transients](http://nesssi.cacr.caltech.edu/catalina/Allns.html)</sub> | <sub>[CRTS Pages](http://crts.caltech.edu/)</sub> | <sub>5,316</sub> | <sub>multiple</sub> |
@@ -17,5 +17,5 @@ Last Updated 2016-08-22 00:24
 | <sub>tcs_cat_pessto_marshall_user_added_stream</sub> | <sub>[PESSTO SN Candidates](http://www.pessto.org/marshall/transients)</sub> | <sub>[PESSTO Pages](http://www.pessto.org/)</sub> | <sub>492</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_asassn_supernova_survey_stream</sub> | <sub>[ASASSN SN Candidate stream](http://www.astronomy.ohio-state.edu/~assassin/sn_list.html)</sub> | <sub>[ASASSN Survey Page](http://www.astronomy.ohio-state.edu/~assassin/index.shtml)</sub> | <sub>372</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_master_survey_stream</sub> | <sub>[MASTER SN Candidates](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>[MASTER Pages](http://observ.pereplet.ru/sn_e.html)</sub> | <sub>286</sub> | <sub>SN Candidates</sub> |
-| <sub>tcs_cat_skymapper_survey_stream</sub> | <sub>[SkyMapper SN Candidates](http://www.mso.anu.edu.au/skymapper/smt/accounts/login/?next=/skymapper/smt/external/pessto/)</sub> | <sub>[SkyMapper Pages](http://rsaa.anu.edu.au/observatories/telescopes/skymapper-telescope)</sub> | <sub>68</sub> | <sub>SN Candidates</sub> |
+| <sub>tcs_cat_skymapper_survey_stream</sub> | <sub>[SkyMapper SN Candidates](http://www.mso.anu.edu.au/skymapper/smt/accounts/login/?next=/skymapper/smt/external/pessto/)</sub> | <sub>[SkyMapper Pages](http://rsaa.anu.edu.au/observatories/telescopes/skymapper-telescope)</sub> | <sub>69</sub> | <sub>SN Candidates</sub> |
 | <sub>tcs_cat_chase_survey_stream</sub> | <sub>[CHASE SN Candidates](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>[CHASE Pages](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>3</sub> | <sub>SN Candidates</sub> |

@@ -1,4 +1,4 @@
-Last Updated 2016-11-01 10:37  
+Last Updated 2016-11-01 11:07  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -33,3 +33,4 @@ Last Updated 2016-11-01 10:37
 | <sub>tcs_cat_skymapper_survey_stream</sub> | <sub>[SkyMapper SN Candidates](http://www.mso.anu.edu.au/skymapper/smt/accounts/login/?next=/skymapper/smt/external/pessto/)</sub> | <sub>[SkyMapper Pages](http://rsaa.anu.edu.au/observatories/telescopes/skymapper-telescope)</sub> | <sub>89</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_chase_survey_stream</sub> | <sub>[CHASE SN Candidates](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>[CHASE Pages](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>3</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_milliquas_test</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>1</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |
+| <sub>tcs_cat_gaia_dr1_upgrade</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>0</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |

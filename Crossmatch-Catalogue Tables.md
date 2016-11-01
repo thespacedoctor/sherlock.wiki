@@ -1,4 +1,4 @@
-Last Updated 2016-11-01 15:37  
+Last Updated 2016-11-01 16:07  
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -34,3 +34,8 @@ Last Updated 2016-11-01 15:37
 | <sub>tcs_cat_chase_survey_stream</sub> | <sub>[CHASE SN Candidates](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>[CHASE Pages](http://www.das.uchile.cl/proyectoCHASE/)</sub> | <sub>3</sub> | <sub></sub> | <sub></sub> | <sub>SN Candidates</sub> | <sub>None</sub> |
 | <sub>tcs_cat_milliquas_test</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>1</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |
 | <sub>tcs_cat_gaia_dr1_upgrade</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>0</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |
+| <sub>tcs_cat_2mass_psc_final_upgrade</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>0</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |
+| <sub>tcs_cat_guide_star_catalogue_v2_3_upgrade</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>0</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |
+| <sub>tcs_cat_ps1_ubercal_stars_v1_upgrade</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>0</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |
+| <sub>tcs_cat_sdss_photo_stars_galaxies_dr12_upgrade</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>0</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |
+| <sub>tcs_cat_sdss_spect_galaxies_qsos_dr12_upgrade</sub> | <sub>[None](None)</sub> | <sub>[None](None)</sub> | <sub>0</sub> | <sub></sub> | <sub></sub> | <sub>None</sub> | <sub>None</sub> |

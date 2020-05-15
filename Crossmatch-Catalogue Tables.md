@@ -1,7 +1,9 @@
-Last Updated 2018-09-17 10:49
+Last Updated 2020-05-15 10:07
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| <sub>tcs_cat_ps1_dr1</sub> | <sub>[PanSTARRS DR1](https://panstarrs.stsci.edu/)</sub> | <sub>[PanSTARRS at MAST](https://arxiv.org/abs/1612.05243)</sub> | <sub>2,847,109,395</sub> | <sub></sub> | <sub></sub> | <sub>stars, galaxies</sub> | <sub>9</sub> |
+| <sub>tcs_cat_gaia_dr2</sub> | <sub>[Gaia DR2](http://www.cosmos.esa.int/web/gaia/dr2)</sub> | <sub>[Gaia Data Release 2](https://www.aanda.org/component/article?access=doi&doi=10.1051/0004-6361/201833051)</sub> | <sub>1,692,919,135</sub> | <sub></sub> | <sub></sub> | <sub>stars, some galaxies</sub> | <sub>6</sub> |
 | <sub>tcs_cat_gaia_dr1</sub> | <sub>[Gaia DR1](http://www.cosmos.esa.int/web/gaia/dr1)</sub> | <sub>[The Gaia mission Paper](http://www.aanda.org/articles/aa/abs/2016/11/aa29272-16/aa29272-16.html)</sub> | <sub>1,142,679,769</sub> | <sub></sub> | <sub></sub> | <sub>stars, some galaxies</sub> | <sub>5</sub> |
 | <sub>tcs_cat_guide_star_catalogue_v2_3</sub> | <sub>[GSC v2.3](http://gsss.stsci.edu/Catalogs/GSC/GSC2/gsc23/gsc23_release_notes.htm)</sub> | <sub>[STScI, 2006](http://gsss.stsci.edu/Catalogs/GSC/GSC2/gsc23/gsc23_release_notes.htm)</sub> | <sub>945,569,477</sub> | <sub>[✓](http://cdsarc.u-strasbg.fr/viz-bin/VizieR?-source=I/305)</sub> | <sub></sub> | <sub>stars</sub> | <sub>3</sub> |
 | <sub>tcs_cat_ppmxl_final</sub> | <sub>[The PPMXL Catalog Of Positions And Proper Motions](http://dc.zah.uni-heidelberg.de/ppmxl/q/cone/info)</sub> | <sub>[PPMXL Website](http://dc.zah.uni-heidelberg.de/ppmxl/q/cone/info)</sub> | <sub>910,357,727</sub> | <sub>[✓](1)</sub> | <sub></sub> | <sub>stars and galaxies</sub> | <sub>6</sub> |

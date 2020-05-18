@@ -1,4 +1,4 @@
-Last Updated 2020-05-18 21:02
+Last Updated 2020-05-18 21:06
 
 | <sub>Table Name</sub> | <sub>Description</sub> | <sub>Reference</sub> | <sub>Number Rows</sub> | <sub>Vizier</sub> | <sub>NED</sub> | <sub>Objects</sub> | <sub>Weight (1-10)</sub> |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
